@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-11-30T12:43:54.683153+00:00",
+  "generated_at": "2026-11-30T22:24:36.012070+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-01 科技动向日报",
+      "date": "2026-12-01",
+      "summary": "数据不足",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-01_科技动向日报.md",
+      "excerpt": "数据不足"
+    },
     {
       "public": true,
       "type": "market_radar",

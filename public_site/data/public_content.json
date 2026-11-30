@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-11-28T01:16:26.738191+00:00",
+  "generated_at": "2026-11-30T04:17:38.148809+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-11-30 午间复盘",
+      "date": "2026-11-30",
+      "slug": "2026-11-30_2026-11-30-午间复盘",
+      "summary": "创业板指深V反转+2.77%，融资保证金降至80%激活杠杆资金，半导体设备ETF连续涨停，CPO易中天首次分化天孚通信掉队",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-11/2026-11-30_2026-11-30-午间复盘.md",
+      "excerpt": "创业板指深V反转+2.77%，融资保证金降至80%激活杠杆资金，半导体设备ETF连续涨停，CPO易中天首次分化天孚通信掉队"
+    },
     {
       "public": true,
       "type": "market_radar",

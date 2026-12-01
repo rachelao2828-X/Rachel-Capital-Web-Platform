@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-01T15:52:00.763009+00:00",
+  "generated_at": "2026-12-01T22:17:24.574954+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-02 科技动向日报",
+      "date": "2026-12-02",
+      "summary": "美股AI与半导体主线在疑虑后重新走强，英伟达GTC前密集释放AI基建与生态信号；但NAND合约价23个月来首次下跌、美国对华关税与风险提示升级，构成方向相反的两股力量。",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-02_科技动向日报.md",
+      "excerpt": "美股AI与半导体主线在疑虑后重新走强，英伟达GTC前密集释放AI基建与生态信号；但NAND合约价23个月来首次下跌、美国对华关税与风险提示升级，构成方向相反的两股力量。"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

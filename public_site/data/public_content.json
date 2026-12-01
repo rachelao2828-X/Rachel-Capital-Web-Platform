@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:24:36.012070+00:00",
+  "generated_at": "2026-12-01T04:17:56.884015+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,28 @@
       ],
       "path": "daily/2026/2026-12/2026-12-01_科技动向日报.md",
       "excerpt": "数据不足"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-01 午间复盘",
+      "date": "2026-12-01",
+      "slug": "2026-12-01_2026-12-01-午间复盘",
+      "summary": "昨日大涨后全面获利回吐——CPO易中天集体暴跌确认短期见顶，半导体全面回调但房地产逆势走强，风格切换信号显现",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-01_2026-12-01-午间复盘.md",
+      "excerpt": "昨日大涨后全面获利回吐——CPO易中天集体暴跌确认短期见顶，半导体全面回调但房地产逆势走强，风格切换信号显现"
     },
     {
       "public": true,

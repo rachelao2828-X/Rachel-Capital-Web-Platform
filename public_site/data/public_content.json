@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-02T12:47:42.647436+00:00",
+  "generated_at": "2026-12-02T22:15:43.405641+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-03 科技动向日报",
+      "date": "2026-12-03",
+      "summary": "AI基础设施资本开支继续加码，但美股科技股回调与全球央行鹰派信号令风险偏好分化",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-03_科技动向日报.md",
+      "excerpt": "AI基础设施资本开支继续加码，但美股科技股回调与全球央行鹰派信号令风险偏好分化"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

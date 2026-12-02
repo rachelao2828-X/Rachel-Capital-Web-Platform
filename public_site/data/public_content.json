@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:17:24.574954+00:00",
+  "generated_at": "2026-12-02T04:16:37.120062+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,28 @@
       ],
       "path": "daily/2026/2026-12/2026-12-02_科技动向日报.md",
       "excerpt": "美股AI与半导体主线在疑虑后重新走强，英伟达GTC前密集释放AI基建与生态信号；但NAND合约价23个月来首次下跌、美国对华关税与风险提示升级，构成方向相反的两股力量。"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-02 午间复盘",
+      "date": "2026-12-02",
+      "slug": "2026-12-02_2026-12-02-午间复盘",
+      "summary": "DeepSeek开源昇腾推理代码催化华为算力爆发，但寒武纪+新易盛双停牌、宁德时代AH股双杀，市场极致分化",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-02_2026-12-02-午间复盘.md",
+      "excerpt": "DeepSeek开源昇腾推理代码催化华为算力爆发，但寒武纪+新易盛双停牌、宁德时代AH股双杀，市场极致分化"
     },
     {
       "public": true,

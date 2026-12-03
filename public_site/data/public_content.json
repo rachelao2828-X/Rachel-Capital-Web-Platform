@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:15:43.405641+00:00",
+  "generated_at": "2026-12-03T04:17:50.422938+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,28 @@
       ],
       "path": "daily/2026/2026-12/2026-12-03_科技动向日报.md",
       "excerpt": "AI基础设施资本开支继续加码，但美股科技股回调与全球央行鹰派信号令风险偏好分化"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-03 午间复盘",
+      "date": "2026-12-03",
+      "slug": "2026-12-03_2026-12-03-午间复盘",
+      "summary": "新央企中国特种化工集团组建引爆化工涨停潮，华为昇腾链分歧日（证通电子断板、常山北明6连板），算力工程净流出75亿，资金向化工/材料轮动",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-03_2026-12-03-午间复盘.md",
+      "excerpt": "新央企中国特种化工集团组建引爆化工涨停潮，华为昇腾链分歧日（证通电子断板、常山北明6连板），算力工程净流出75亿，资金向化工/材料轮动"
     },
     {
       "public": true,

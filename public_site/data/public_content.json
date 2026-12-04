@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:56:23.264254+00:00",
+  "generated_at": "2026-12-04T04:17:52.919633+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,28 @@
       ],
       "path": "daily/2026/2026-12/2026-12-04_科技动向日报.md",
       "excerpt": "美股科技与半导体轮动强化AI算力景气，但美国对华半导体管制全链条收紧并传导至模型迭代，成为今日最核心变量。"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-04 午间复盘",
+      "date": "2026-12-04",
+      "slug": "2026-12-04_2026-12-04-午间复盘",
+      "summary": "高开低走放量杀跌，CPO龙头中际旭创跌破480元关键支撑，化工板块一日游全面退潮，资金从电子硬件涌入华为算力链",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-04_2026-12-04-午间复盘.md",
+      "excerpt": "高开低走放量杀跌，CPO龙头中际旭创跌破480元关键支撑，化工板块一日游全面退潮，资金从电子硬件涌入华为算力链"
     },
     {
       "public": true,

@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-04T12:48:24.345052+00:00",
+  "generated_at": "2026-12-04T22:21:37.884684+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-05 科技动向日报",
+      "date": "2026-12-05",
+      "summary": "美股AI与半导体板块抛售叠加就业降温引发全球风险偏好回落，中国政策定调与科创板块相对强势形成对冲。",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-05_科技动向日报.md",
+      "excerpt": "美股AI与半导体板块抛售叠加就业降温引发全球风险偏好回落，中国政策定调与科创板块相对强势形成对冲。"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

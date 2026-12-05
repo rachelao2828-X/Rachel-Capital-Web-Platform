@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:21:37.884684+00:00",
+  "generated_at": "2026-12-05T01:09:30.690349+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,29 @@
       ],
       "path": "daily/2026/2026-12/2026-12-05_科技动向日报.md",
       "excerpt": "美股AI与半导体板块抛售叠加就业降温引发全球风险偏好回落，中国政策定调与科创板块相对强势形成对冲。"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-05 周度复盘",
+      "date": "2026-12-05",
+      "slug": "2026-12-05_2026-12-05-周度复盘",
+      "summary": "OpenAI营收停滞引爆全球AI交易信心危机，A股CPO高位退潮与量子科技/华为昇腾新主线崛起同步，市场从AI普涨切换至AI分化",
+      "source": "coze",
+      "review_type": "周度复盘",
+      "markets": [
+        "A股",
+        "港股",
+        "美股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "周度复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-05_2026-12-05-周度复盘.md",
+      "excerpt": "OpenAI营收停滞引爆全球AI交易信心危机，A股CPO高位退潮与量子科技/华为昇腾新主线崛起同步，市场从AI普涨切换至AI分化"
     },
     {
       "public": true,

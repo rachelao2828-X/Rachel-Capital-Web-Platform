@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-07T12:48:37.463166+00:00",
+  "generated_at": "2026-12-07T22:22:35.432027+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-08 科技动向日报",
+      "date": "2026-12-08",
+      "summary": "美股科技股集体回调、AI算力主线估值修正，而存储与先进制程涨价、AI智能体联盟与国产替代管制博弈构成多空交织格局",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-08_科技动向日报.md",
+      "excerpt": "美股科技股集体回调、AI算力主线估值修正，而存储与先进制程涨价、AI智能体联盟与国产替代管制博弈构成多空交织格局"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

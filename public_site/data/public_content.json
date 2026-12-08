@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-08T13:23:21.815957+00:00",
+  "generated_at": "2026-12-08T22:28:20.888760+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-09 科技动向日报",
+      "date": "2026-12-09",
+      "summary": "美股科技板块领涨但龙头分化，AI芯片合规与政策不确定性升温；国内政策定调偏暖、A股科技成长领涨。",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-09_科技动向日报.md",
+      "excerpt": "美股科技板块领涨但龙头分化，AI芯片合规与政策不确定性升温；国内政策定调偏暖、A股科技成长领涨。"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

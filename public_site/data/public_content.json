@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:22:35.432027+00:00",
+  "generated_at": "2026-12-08T04:18:01.015654+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,28 @@
       ],
       "path": "daily/2026/2026-12/2026-12-08_科技动向日报.md",
       "excerpt": "美股科技股集体回调、AI算力主线估值修正，而存储与先进制程涨价、AI智能体联盟与国产替代管制博弈构成多空交织格局"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-08 午间复盘",
+      "date": "2026-12-08",
+      "slug": "2026-12-08_2026-12-08-午间复盘",
+      "summary": "三大指数低开高走全面反弹，科创50领涨3.07%；量子科技大幅退潮多股跌停（昨日预警兑现），可控核聚变受ITER催化走强，半导体ETF连续4日净流入19亿",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-08_2026-12-08-午间复盘.md",
+      "excerpt": "三大指数低开高走全面反弹，科创50领涨3.07%；量子科技大幅退潮多股跌停（昨日预警兑现），可控核聚变受ITER催化走强，半导体ETF连续4日净流入19亿"
     },
     {
       "public": true,

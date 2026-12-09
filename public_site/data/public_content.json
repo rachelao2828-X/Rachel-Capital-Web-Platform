@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-09T12:43:07.643870+00:00",
+  "generated_at": "2026-12-09T22:17:28.329406+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-10 科技动向日报",
+      "date": "2026-12-10",
+      "summary": "美联储紧缩周期或延续至2027年，美国国会NDAA草案将对华AI芯片管制立法化，先进算力供给与估值压力同步上升。",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-10_科技动向日报.md",
+      "excerpt": "美联储紧缩周期或延续至2027年，美国国会NDAA草案将对华AI芯片管制立法化，先进算力供给与估值压力同步上升。"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

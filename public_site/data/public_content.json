@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:28:20.888760+00:00",
+  "generated_at": "2026-12-09T04:17:12.247976+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,28 @@
       ],
       "path": "daily/2026/2026-12/2026-12-09_科技动向日报.md",
       "excerpt": "美股科技板块领涨但龙头分化，AI芯片合规与政策不确定性升温；国内政策定调偏暖、A股科技成长领涨。"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-09 午间复盘",
+      "date": "2026-12-09",
+      "slug": "2026-12-09_2026-12-09-午间复盘",
+      "summary": "科技板块剧烈分化——国产算力独走强（海光+5.94%/中科曙光+3.15%），光通信CPO链集体杀跌（中际旭创-4.13%/新易盛-4.70%），FOMC今夜公布加息25bp概率94.9%压制风险偏好",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-09_2026-12-09-午间复盘.md",
+      "excerpt": "科技板块剧烈分化——国产算力独走强（海光+5.94%/中科曙光+3.15%），光通信CPO链集体杀跌（中际旭创-4.13%/新易盛-4.70%），FOMC今夜公布加息25bp概率94.9%压制风险偏好"
     },
     {
       "public": true,

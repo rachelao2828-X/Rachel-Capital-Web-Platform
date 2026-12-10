@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:17:28.329406+00:00",
+  "generated_at": "2026-12-10T04:16:58.571102+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,28 @@
       ],
       "path": "daily/2026/2026-12/2026-12-10_科技动向日报.md",
       "excerpt": "美联储紧缩周期或延续至2027年，美国国会NDAA草案将对华AI芯片管制立法化，先进算力供给与估值压力同步上升。"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-10 午间复盘",
+      "date": "2026-12-10",
+      "slug": "2026-12-10_2026-12-10-午间复盘",
+      "summary": "美联储加息落地+博通AI芯片收入暴增245%+英伟达补交10-Q三重催化，半导体全线爆发领涨，CPO昨日暴跌后强势反弹",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-10_2026-12-10-午间复盘.md",
+      "excerpt": "美联储加息落地+博通AI芯片收入暴增245%+英伟达补交10-Q三重催化，半导体全线爆发领涨，CPO昨日暴跌后强势反弹"
     },
     {
       "public": true,

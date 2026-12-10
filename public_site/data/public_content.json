@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-10T14:15:54.639892+00:00",
+  "generated_at": "2026-12-10T22:20:19.197837+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-11 科技动向日报",
+      "date": "2026-12-11",
+      "summary": "美联储加息与AI基建融资担忧引发美股科技链重挫，国内A股放量普涨且半导体设备景气上修、中央最高层级定调信号升温，形成外部风险与内部政策对冲并存的格局。",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-11_科技动向日报.md",
+      "excerpt": "美联储加息与AI基建融资担忧引发美股科技链重挫，国内A股放量普涨且半导体设备景气上修、中央最高层级定调信号升温，形成外部风险与内部政策对冲并存的格局。"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

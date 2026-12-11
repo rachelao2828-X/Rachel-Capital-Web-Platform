@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-11T14:52:41.077993+00:00",
+  "generated_at": "2026-12-11T22:20:33.842551+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-12 科技动向日报",
+      "date": "2026-12-12",
+      "summary": "美联储鹰派转向叠加AI资本开支疑虑压制全球风险偏好，美股周线连跌但费半单日反弹4.24%；A股科技成长高位回调、消费价值切换，中美芯片管制博弈与国产替代主线同步升温",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-12_科技动向日报.md",
+      "excerpt": "美联储鹰派转向叠加AI资本开支疑虑压制全球风险偏好，美股周线连跌但费半单日反弹4.24%；A股科技成长高位回调、消费价值切换，中美芯片管制博弈与国产替代主线同步升温"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

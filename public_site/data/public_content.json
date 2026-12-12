@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:20:33.842551+00:00",
+  "generated_at": "2026-12-12T01:12:25.112216+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,29 @@
       ],
       "path": "daily/2026/2026-12/2026-12-12_科技动向日报.md",
       "excerpt": "美联储鹰派转向叠加AI资本开支疑虑压制全球风险偏好，美股周线连跌但费半单日反弹4.24%；A股科技成长高位回调、消费价值切换，中美芯片管制博弈与国产替代主线同步升温"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-12 周度复盘",
+      "date": "2026-12-12",
+      "slug": "2026-12-12_2026-12-12-周度复盘",
+      "summary": "中央经济工作会议稳市机制定调+美联储鹰派加息双重冲击下，资金从科技成长向大消费+高股息蓝筹切换，A股呈现指数稳内部大调仓特征",
+      "source": "coze",
+      "review_type": "周度复盘",
+      "markets": [
+        "A股",
+        "港股",
+        "美股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "周度复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-12_2026-12-12-周度复盘.md",
+      "excerpt": "中央经济工作会议稳市机制定调+美联储鹰派加息双重冲击下，资金从科技成长向大消费+高股息蓝筹切换，A股呈现指数稳内部大调仓特征"
     },
     {
       "public": true,

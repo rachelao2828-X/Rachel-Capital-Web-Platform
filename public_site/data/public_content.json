@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:24:27.470298+00:00",
+  "generated_at": "2026-12-14T04:18:08.730736+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,28 @@
       ],
       "path": "daily/2026/2026-12/2026-12-14_科技动向日报.md",
       "excerpt": "AI交易由领涨转为波动源，美股周线齐跌，叠加美联储加息与对华半导体管制收紧"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-14 午间复盘",
+      "date": "2026-12-14",
+      "slug": "2026-12-14_2026-12-14-午间复盘",
+      "summary": "隔夜美股费半暴涨4.24%但A股半导体逆势跌1.14%，科创50领跌-1.16%，科技与美股脱钩；资金转攻汽车+电力+消费，长城汽车涨停/西安饮食9天7板",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-14_2026-12-14-午间复盘.md",
+      "excerpt": "隔夜美股费半暴涨4.24%但A股半导体逆势跌1.14%，科创50领跌-1.16%，科技与美股脱钩；资金转攻汽车+电力+消费，长城汽车涨停/西安饮食9天7板"
     },
     {
       "public": true,

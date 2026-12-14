@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-14T13:50:57.814662+00:00",
+  "generated_at": "2026-12-14T22:21:47.854055+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-15 科技动向日报",
+      "date": "2026-12-15",
+      "summary": "美股AI主线由涨转跌、费半单日跌超3%并拖累英伟达创年内收盘新低，叠加Nscale暂停与Anthropic关联数据中心建设暴露AI基建融资瓶颈，全球科技成长资产进入估值重估阶段",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-15_科技动向日报.md",
+      "excerpt": "美股AI主线由涨转跌、费半单日跌超3%并拖累英伟达创年内收盘新低，叠加Nscale暂停与Anthropic关联数据中心建设暴露AI基建融资瓶颈，全球科技成长资产进入估值重估阶段"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

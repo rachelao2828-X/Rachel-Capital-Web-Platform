@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:21:47.854055+00:00",
+  "generated_at": "2026-12-15T04:19:07.124853+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,28 @@
       ],
       "path": "daily/2026/2026-12/2026-12-15_科技动向日报.md",
       "excerpt": "美股AI主线由涨转跌、费半单日跌超3%并拖累英伟达创年内收盘新低，叠加Nscale暂停与Anthropic关联数据中心建设暴露AI基建融资瓶颈，全球科技成长资产进入估值重估阶段"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-15 午间复盘",
+      "date": "2026-12-15",
+      "slug": "2026-12-15_2026-12-15-午间复盘",
+      "summary": "半导体逆势反弹终结脱钩美股，CPO三皇分化新易盛翻红主力净流入5.55亿居首，消费退潮+港股大跌拖累情绪",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-15_2026-12-15-午间复盘.md",
+      "excerpt": "半导体逆势反弹终结脱钩美股，CPO三皇分化新易盛翻红主力净流入5.55亿居首，消费退潮+港股大跌拖累情绪"
     },
     {
       "public": true,

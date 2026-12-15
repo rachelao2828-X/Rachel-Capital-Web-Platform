@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:19:07.124853+00:00",
+  "generated_at": "2026-12-15T12:44:02.845370+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,29 @@
       ],
       "path": "daily/2026/2026-12/2026-12-15_科技动向日报.md",
       "excerpt": "美股AI主线由涨转跌、费半单日跌超3%并拖累英伟达创年内收盘新低，叠加Nscale暂停与Anthropic关联数据中心建设暴露AI基建融资瓶颈，全球科技成长资产进入估值重估阶段"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-15 市场复盘报告",
+      "date": "2026-12-15",
+      "slug": "2026-12-15_2026-12-15-市场复盘报告",
+      "summary": "📊 ETF数据补更完成（2026-12-15）\\n\\n🏛️ 国家队ETF：0/8 只获取成功\\n  无显著变化（|份额变动|<1亿份）\\n\\n📈 行业ETF：0/10 只获取成功\\n\\n报告已更新：[市场复盘](computer:///Coze/Drive/小扣/所有对话/主对话/投研复盘/2026-12-15_市场复盘.md)",
+      "source": "coze",
+      "review_type": "每日复盘",
+      "markets": [
+        "A股",
+        "港股",
+        "美股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "复盘报告"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-15_2026-12-15-市场复盘报告.md",
+      "excerpt": "📊 ETF数据补更完成（2026-12-15）\\n\\n🏛️ 国家队ETF：0/8 只获取成功\\n  无显著变化（|份额变动|<1亿份）\\n\\n📈 行业ETF：0/10 只获取成功\\n\\n报告已更新：[市场复盘](computer:///Coze/Drive/小扣/所有对话/主对话/投研复盘/2026-12-15_市场复盘.md)"
     },
     {
       "public": true,

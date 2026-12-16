@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:23:25.350446+00:00",
+  "generated_at": "2026-12-16T04:17:36.482081+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,28 @@
       ],
       "path": "daily/2026/2026-12/2026-12-16_科技动向日报.md",
       "excerpt": "数据不足"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-16 午间复盘",
+      "date": "2026-12-16",
+      "slug": "2026-12-16_2026-12-16-午间复盘",
+      "summary": "A股低开高走创业板领涨1.83%，CPO易中天+源杰科技集体爆发，半导体设备受MATCH法案受阻催化走强；但全市场超3100只个股下跌，指数与个股严重背离",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-16_2026-12-16-午间复盘.md",
+      "excerpt": "A股低开高走创业板领涨1.83%，CPO易中天+源杰科技集体爆发，半导体设备受MATCH法案受阻催化走强；但全市场超3100只个股下跌，指数与个股严重背离"
     },
     {
       "public": true,

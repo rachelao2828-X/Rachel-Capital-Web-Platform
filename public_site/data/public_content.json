@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-17T12:46:23.639912+00:00",
+  "generated_at": "2026-12-17T22:20:31.899909+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-18 科技动向日报",
+      "date": "2026-12-18",
+      "summary": "美股芯片与大型科技股引领连续第二日大涨、费城半导体指数单日涨8.65%，中美经贸休战进一步延期且美方释放非最尖端芯片分层放松信号；但A股当日行情数据多源严重冲突，国内盘面结论暂不可用。",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-18_科技动向日报.md",
+      "excerpt": "美股芯片与大型科技股引领连续第二日大涨、费城半导体指数单日涨8.65%，中美经贸休战进一步延期且美方释放非最尖端芯片分层放松信号；但A股当日行情数据多源严重冲突，国内盘面结论暂不可用。"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

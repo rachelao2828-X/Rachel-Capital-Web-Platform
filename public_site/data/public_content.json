@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:32:55.343088+00:00",
+  "generated_at": "2026-12-17T04:17:58.171268+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,28 @@
       ],
       "path": "daily/2026/2026-12/2026-12-17_科技动向日报.md",
       "excerpt": "费城半导体指数大涨5.99%领跑美股，AI算力链情绪回暖；中美元首确立建设性战略稳定关系、美方愿扩大对华芯片出口，构成科技板块双主线"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-17 午间复盘",
+      "date": "2026-12-17",
+      "slug": "2026-12-17_2026-12-17-午间复盘",
+      "summary": "CPO缩量消化，资金向消费电子/网络安全/可控核聚变扩散，寒武纪937企稳，协鑫系仍跌停",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-17_2026-12-17-午间复盘.md",
+      "excerpt": "CPO缩量消化，资金向消费电子/网络安全/可控核聚变扩散，寒武纪937企稳，协鑫系仍跌停"
     },
     {
       "public": true,

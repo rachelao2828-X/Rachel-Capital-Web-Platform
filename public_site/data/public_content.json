@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-18T12:44:06.953938+00:00",
+  "generated_at": "2026-12-18T22:24:44.242357+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-19 科技动向日报",
+      "date": "2026-12-19",
+      "summary": "AI龙头Anthropic市值突破2万亿美元，叠加中美元首会晤确立战略稳定新定位，科技风险偏好回升但半导体存储链与利率路径仍存分化。",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-19_科技动向日报.md",
+      "excerpt": "AI龙头Anthropic市值突破2万亿美元，叠加中美元首会晤确立战略稳定新定位，科技风险偏好回升但半导体存储链与利率路径仍存分化。"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

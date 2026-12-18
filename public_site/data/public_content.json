@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:44:43.973853+00:00",
+  "generated_at": "2026-12-18T04:17:58.902136+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,28 @@
       ],
       "path": "daily/2026/2026-12/2026-12-18_科技动向日报.md",
       "excerpt": "美股芯片与大型科技股引领连续第二日大涨、费城半导体指数单日涨8.65%，中美经贸休战进一步延期且美方释放非最尖端芯片分层放松信号；但A股当日行情数据多源严重冲突，国内盘面结论暂不可用。"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-18 午间复盘",
+      "date": "2026-12-18",
+      "slug": "2026-12-18_2026-12-18-午间复盘",
+      "summary": "美光财报超预期HBM售罄带动存储链流入，但CPO/光通信利好兑现后遭25.5亿集中抛售，涨着出货特征明显",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-18_2026-12-18-午间复盘.md",
+      "excerpt": "美光财报超预期HBM售罄带动存储链流入，但CPO/光通信利好兑现后遭25.5亿集中抛售，涨着出货特征明显"
     },
     {
       "public": true,

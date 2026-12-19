@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:24:44.242357+00:00",
+  "generated_at": "2026-12-19T01:12:32.960492+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,29 @@
       ],
       "path": "daily/2026/2026-12/2026-12-19_科技动向日报.md",
       "excerpt": "AI龙头Anthropic市值突破2万亿美元，叠加中美元首会晤确立战略稳定新定位，科技风险偏好回升但半导体存储链与利率路径仍存分化。"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-19 周度复盘",
+      "date": "2026-12-19",
+      "slug": "2026-12-19_2026-12-19-周度复盘",
+      "summary": "中美市场严重脱钩——美股半导体暴涨但A股缩量存量博弈，宽基ETF连续12日净流入超千亿彰显国家队托底意志，资金从纯概念叙事向有业绩兑现的硬件端收敛",
+      "source": "coze",
+      "review_type": "周度复盘",
+      "markets": [
+        "A股",
+        "港股",
+        "美股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "周度复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-19_2026-12-19-周度复盘.md",
+      "excerpt": "中美市场严重脱钩——美股半导体暴涨但A股缩量存量博弈，宽基ETF连续12日净流入超千亿彰显国家队托底意志，资金从纯概念叙事向有业绩兑现的硬件端收敛"
     },
     {
       "public": true,

@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-19T04:55:33.367448+00:00",
+  "generated_at": "2026-12-20T22:23:26.164762+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-21 科技动向日报",
+      "date": "2026-12-21",
+      "summary": "美股连续三日反弹、网络安全与AI芯片维持强势，但美光指引拖累存储链，全球央行紧缩与布伦特重回90美元上方，共同限制风险偏好的修复空间。",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-21_科技动向日报.md",
+      "excerpt": "美股连续三日反弹、网络安全与AI芯片维持强势，但美光指引拖累存储链，全球央行紧缩与布伦特重回90美元上方，共同限制风险偏好的修复空间。"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

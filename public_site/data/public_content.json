@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:40:42.210461+00:00",
+  "generated_at": "2026-12-21T04:18:01.698237+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,28 @@
       ],
       "path": "daily/2026/2026-12/2026-12-21_科技动向日报.md",
       "excerpt": "美股连续三日反弹、网络安全与AI芯片维持强势，但美光指引拖累存储链，全球央行紧缩与布伦特重回90美元上方，共同限制风险偏好的修复空间。"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-21 午间复盘",
+      "date": "2026-12-21",
+      "slug": "2026-12-21_2026-12-21-午间复盘",
+      "summary": "资金从硬件整体搬到软件+应用：计算机爆量45%领涨5.23%，电子缩量7.1%/通信缩量20.1%，CPO与存储链集体失守关键位",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-21_2026-12-21-午间复盘.md",
+      "excerpt": "资金从硬件整体搬到软件+应用：计算机爆量45%领涨5.23%，电子缩量7.1%/通信缩量20.1%，CPO与存储链集体失守关键位"
     },
     {
       "public": true,

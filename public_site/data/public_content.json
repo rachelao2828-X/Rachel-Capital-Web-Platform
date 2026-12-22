@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:15:59.507623+00:00",
+  "generated_at": "2026-12-22T04:20:11.887019+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,28 @@
       ],
       "path": "daily/2026/2026-12/2026-12-22_科技动向日报.md",
       "excerpt": "美股连续第四个交易日上涨、Alphabet与Meta领涨，但美国参议院通过收紧对华AI芯片及半导体设备出口的立法，中方强硬回应，费城半导体指数逆势走低，科技板块呈现分化。"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-22 午间复盘",
+      "date": "2026-12-22",
+      "slug": "2026-12-22_2026-12-22-午间复盘",
+      "summary": "昨日放量普涨次日直接强分歧，AI硬件与AI安全双杀；沪指跌破MA20 3614、创业板破2354，但上证50仅-0.14%，成长宽基ETF放量承接——是减仓不是换仓。",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-22_2026-12-22-午间复盘.md",
+      "excerpt": "昨日放量普涨次日直接强分歧，AI硬件与AI安全双杀；沪指跌破MA20 3614、创业板破2354，但上证50仅-0.14%，成长宽基ETF放量承接——是减仓不是换仓。"
     },
     {
       "public": true,

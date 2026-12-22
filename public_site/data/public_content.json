@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-22T12:43:56.164772+00:00",
+  "generated_at": "2026-12-22T22:26:02.420789+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-23 科技动向日报",
+      "date": "2026-12-23",
+      "summary": "美国芯片出口管制立法推进叠加英伟达评级下调，费城半导体指数大跌4%，美股科技与半导体板块承压。",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-23_科技动向日报.md",
+      "excerpt": "美国芯片出口管制立法推进叠加英伟达评级下调，费城半导体指数大跌4%，美股科技与半导体板块承压。"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

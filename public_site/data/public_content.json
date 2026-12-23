@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:39:39.008416+00:00",
+  "generated_at": "2026-12-23T04:19:10.676877+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,28 @@
       ],
       "path": "daily/2026/2026-12/2026-12-23_科技动向日报.md",
       "excerpt": "美国芯片出口管制立法推进叠加英伟达评级下调，费城半导体指数大跌4%，美股科技与半导体板块承压。"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-23 午间复盘",
+      "date": "2026-12-23",
+      "slug": "2026-12-23_2026-12-23-午间复盘",
+      "summary": "同一部法案两地两种定价：A股买国产替代（光刻机/设备/国产GPU）、卖海外算力链（光模块/存储/液冷）；港股买AI应用平台、卖硬件。沪指盘中失守3600，半日成交7382亿缩量1298亿。",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-23_2026-12-23-午间复盘.md",
+      "excerpt": "同一部法案两地两种定价：A股买国产替代（光刻机/设备/国产GPU）、卖海外算力链（光模块/存储/液冷）；港股买AI应用平台、卖硬件。沪指盘中失守3600，半日成交7382亿缩量1298亿。"
     },
     {
       "public": true,

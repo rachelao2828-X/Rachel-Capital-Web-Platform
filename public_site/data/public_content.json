@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-24T12:44:01.537974+00:00",
+  "generated_at": "2026-12-24T22:25:35.746075+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-25 科技动向日报",
+      "date": "2026-12-25",
+      "summary": "中美经贸安排延期至2027年7月为双边关系提供阶段性确定性，但美方拟签出口管制法案在假期前尾盘扰动科技股，A股缩量收涨、国资LP主导一级市场的格局延续",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-25_科技动向日报.md",
+      "excerpt": "中美经贸安排延期至2027年7月为双边关系提供阶段性确定性，但美方拟签出口管制法案在假期前尾盘扰动科技股，A股缩量收涨、国资LP主导一级市场的格局延续"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

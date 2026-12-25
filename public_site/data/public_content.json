@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-25T12:43:08.667079+00:00",
+  "generated_at": "2026-12-25T22:24:46.926822+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-26 科技动向日报",
+      "date": "2026-12-26",
+      "summary": "中美贸易休战延长六个月至2027年7月10日，但美方将对华AI芯片管制立法化，形成「关税稳、科技紧」的分层格局，AI龙头热度与国产替代主题并行升温。",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-26_科技动向日报.md",
+      "excerpt": "中美贸易休战延长六个月至2027年7月10日，但美方将对华AI芯片管制立法化，形成「关税稳、科技紧」的分层格局，AI龙头热度与国产替代主题并行升温。"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

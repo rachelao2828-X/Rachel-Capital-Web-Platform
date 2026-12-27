@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-26T05:39:25.841582+00:00",
+  "generated_at": "2026-12-27T22:24:25.421407+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-28 科技动向日报",
+      "date": "2026-12-28",
+      "summary": "OpenAI收入预期下修触发A股算力硬件链集体重挫，中际旭创失守年线，资金转向电池与医药等有基本面支撑的方向",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-28_科技动向日报.md",
+      "excerpt": "OpenAI收入预期下修触发A股算力硬件链集体重挫，中际旭创失守年线，资金转向电池与医药等有基本面支撑的方向"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-29T06:55:42.287974+00:00",
+  "generated_at": "2026-12-29T22:29:32.206819+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-30 科技动向日报",
+      "date": "2026-12-30",
+      "summary": "美国对华AI芯片与设备出口管制法制化落地，10年期美债收益率升破5%共振压制全球科技股；A股放量普涨、国产算力替代逻辑中期强化",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-30_科技动向日报.md",
+      "excerpt": "美国对华AI芯片与设备出口管制法制化落地，10年期美债收益率升破5%共振压制全球科技股；A股放量普涨、国产算力替代逻辑中期强化"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

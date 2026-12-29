@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:30:11.834779+00:00",
+  "generated_at": "2026-12-29T04:18:22.104898+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
     {
@@ -25,6 +25,28 @@
       ],
       "path": "daily/2026/2026-12/2026-12-29_科技动向日报.md",
       "excerpt": "美国空袭古巴叠加对华AI芯片出口管制立法推进，全球风险偏好承压、中概股领跌；但A股成长风格与算力硬件逆势走强，国产替代主线升温"
+    },
+    {
+      "public": true,
+      "type": "market_radar",
+      "title": "2026-12-29 午间复盘",
+      "date": "2026-12-29",
+      "slug": "2026-12-29_2026-12-29-午间复盘",
+      "summary": "光模块涨价+长鑫移出CMC+台积电涨价三催化同日落地，资金从光纤/玻纤涨价链搬回CPO+算力芯片+网络安全，但成交仍缩量53亿——不是增量，是同一笔钱换到更能算2027业绩的方向",
+      "source": "coze",
+      "review_type": "午间复盘",
+      "markets": [
+        "A股",
+        "港股"
+      ],
+      "ecosystem": [],
+      "companies": [],
+      "tags": [
+        "市场雷达",
+        "午间复盘"
+      ],
+      "path": "market-radar/2026/2026-12/2026-12-29_2026-12-29-午间复盘.md",
+      "excerpt": "光模块涨价+长鑫移出CMC+台积电涨价三催化同日落地，资金从光纤/玻纤涨价链搬回CPO+算力芯片+网络安全，但成交仍缩量53亿——不是增量，是同一笔钱换到更能算2027业绩的方向"
     },
     {
       "public": true,

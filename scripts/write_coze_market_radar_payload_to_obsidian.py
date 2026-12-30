@@ -6,11 +6,14 @@ from __future__ import annotations
 import argparse
 import base64
 from datetime import date
+import gzip
 import json
 import os
 from pathlib import Path
 import re
+import time
 from typing import Any
+import urllib.request
 
 
 DEFAULT_VAULT_PATH = "/Users/rachelao/Documents/Rachel Capital"
@@ -84,9 +87,43 @@ def yaml_scalar(value: str) -> str:
     return json.dumps(value, ensure_ascii=False)
 
 
+def _decode_gzip_base64(value: str) -> str:
+    """解码 gzip+base64 正文；若实际是未压缩的 base64 也兼容。"""
+    raw = base64.b64decode(str(value))
+    try:
+        raw = gzip.decompress(raw)
+    except OSError:
+        pass
+    return raw.decode("utf-8", errors="replace")
+
+
+def _fetch_markdown_url(url: str) -> str:
+    """当正文体积超出 repository_dispatch 限制时，从 URL 拉取完整正文。"""
+    last_error = ""
+    for attempt in range(3):
+        try:
+            request = urllib.request.Request(
+                url,
+                headers={
+                    "User-Agent": "coze-market-radar-publisher",
+                    "Accept": "text/plain, text/markdown, */*",
+                },
+            )
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return response.read().decode("utf-8", errors="replace")
+        except Exception as exc:  # noqa: BLE001
+            last_error = f"{type(exc).__name__}: {exc}"
+            time.sleep(2 * (attempt + 1))
+    raise SystemExit(f"Failed to download payload markdown from {url}: {last_error}")
+
+
 def payload_markdown(payload: dict[str, Any], report_date: str) -> str:
     raw = ""
-    if payload.get("markdown_base64"):
+    if payload.get("markdown_gzip_base64"):
+        raw = _decode_gzip_base64(str(payload["markdown_gzip_base64"]))
+    elif payload.get("markdown_url"):
+        raw = _fetch_markdown_url(str(payload["markdown_url"]))
+    elif payload.get("markdown_base64"):
         raw = base64.b64decode(str(payload["markdown_base64"])).decode("utf-8", errors="replace")
     else:
         raw = str(next((payload.get(field) for field in MARKDOWN_FIELDS if payload.get(field)), ""))
@@ -109,7 +146,8 @@ def payload_markdown(payload: dict[str, Any], report_date: str) -> str:
         raise SystemExit(
             "Coze payload does not contain a complete Market Radar report body "
             f"({len(compact_body)} characters; minimum {MIN_BODY_CHARACTERS}). "
-            "Send the full report in markdown, markdown_base64, content, body, "
+            "Send the full report in markdown, markdown_base64, markdown_gzip_base64, "
+            "markdown_url, content, body, "
             "report_markdown, report_content, or full_report."
         )
     return body.strip() + "\n"

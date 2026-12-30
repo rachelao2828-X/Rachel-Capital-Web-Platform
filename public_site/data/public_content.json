@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-30T12:41:00.250132+00:00",
+  "generated_at": "2026-12-30T22:25:44.350777+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2026-12-31 科技动向日报",
+      "date": "2026-12-31",
+      "summary": "美对华半导体出口管制立法化（S.6088）临近2027年1月1日自动生效，叠加美联储鹰派加息与美股三连跌，全球科技与半导体板块承压，网络安全因AI安全事件逆市创历史新高。",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2026/2026-12/2026-12-31_科技动向日报.md",
+      "excerpt": "美对华半导体出口管制立法化（S.6088）临近2027年1月1日自动生效，叠加美联储鹰派加息与美股三连跌，全球科技与半导体板块承压，网络安全因AI安全事件逆市创历史新高。"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

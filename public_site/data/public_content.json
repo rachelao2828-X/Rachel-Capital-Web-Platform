@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-31T12:41:16.454798+00:00",
+  "generated_at": "2026-12-31T22:21:14.736754+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2027-01-01 科技动向日报",
+      "date": "2027-01-01",
+      "summary": "利率上行、美联储偏鹰与AI估值消化叠加，科技股风险偏好承压，出口管制与关税升级重塑AI供应链。",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2027/2027-01/2027-01-01_科技动向日报.md",
+      "excerpt": "利率上行、美联储偏鹰与AI估值消化叠加，科技股风险偏好承压，出口管制与关税升级重塑AI供应链。"
+    },
     {
       "public": true,
       "type": "daily_intelligence",

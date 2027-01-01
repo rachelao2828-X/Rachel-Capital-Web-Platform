@@ -1,7 +1,31 @@
 {
-  "generated_at": "2027-01-01T12:43:04.065226+00:00",
+  "generated_at": "2027-01-01T22:26:56.745232+00:00",
   "source_vault": "/home/runner/work/Rachel-Capital-Web-Platform/Rachel-Capital-Web-Platform/obsidian-vault",
   "items": [
+    {
+      "public": true,
+      "type": "daily_intelligence",
+      "title": "2027-01-02 科技动向日报",
+      "date": "2027-01-02",
+      "summary": "美国《出口管制现代化法案》今日生效，以立法形式固化对华尖端AI半导体与设备出口限制，全球AI算力供应链进入国产替代加速与摩擦升级并行阶段。",
+      "source": "coze",
+      "ecosystem": [
+        "综合"
+      ],
+      "companies": [],
+      "tags": [
+        "科技动向",
+        "投研日报",
+        "AI芯片",
+        "液冷",
+        "先进封装",
+        "核聚变",
+        "固态电池",
+        "商业航天"
+      ],
+      "path": "daily/2027/2027-01/2027-01-02_科技动向日报.md",
+      "excerpt": "美国《出口管制现代化法案》今日生效，以立法形式固化对华尖端AI半导体与设备出口限制，全球AI算力供应链进入国产替代加速与摩擦升级并行阶段。"
+    },
     {
       "public": true,
       "type": "daily_intelligence",
